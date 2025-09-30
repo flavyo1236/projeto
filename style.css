@@ -1,0 +1,139 @@
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f4f4; /* Cinza claro */
+    color: #333;
+}
+
+/* HEADER E NAVEGAÇÃO */
+header {
+    background-color: #c40f3b; /* Vermelho Austríaco */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 10px 0;
+    display: flex;
+    flex-wrap: wrap; /* Garante que os itens quebrem a linha em telas pequenas (Responsividade) */
+    justify-content: center;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    display: block;
+    transition: background-color 0.3s;
+    font-size: 0.9em;
+}
+
+nav ul li a:hover {
+    background-color: #a00c2f;
+}
+
+/* SEÇÕES DE CONTEÚDO */
+main {
+    padding: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+section h2 {
+    color: #c40f3b;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* IMAGENS E LINKS */
+.section-image {
+    max-width: 100%; /* Adaptabilidade da imagem (Responsividade) */
+    height: auto;
+    border-radius: 5px;
+    margin-top: 15px;
+    display: block;
+}
+
+.external-link {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 15px;
+    background-color: #007bff; /* Azul para links */
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.external-link:hover {
+    background-color: #0056b3;
+}
+
+/* FORMATAÇÃO DE LISTAS E TABELAS */
+section ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    font-size: 0.8em;
+}
+
+/* MEDIA QUERIES PARA RESPONSIVIDADE (Celulares e Telas Menores) */
+@media (max-width: 768px) {
+    
+    header h1 {
+        font-size: 1.8em;
+    }
+    
+    nav ul {
+        flex-direction: column; /* Links do menu em coluna */
+    }
+
+    nav ul li {
+        width: 100%; /* Ocupa a largura total */
+        text-align: center;
+    }
+}
